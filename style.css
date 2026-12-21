@@ -1,0 +1,211 @@
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: cursive;
+    background-color: #f4f6fa;
+    color: #333;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+    font-size: 13px;
+}
+
+/* Header */
+header {
+    background-color: #203b60;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+header h1 {
+    margin: 5px;
+    font-size: 26px;
+}
+
+header p {
+    font-size: 13px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Two-Column Layout */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: start;
+}
+
+/* Section Cards */
+section {
+    background-color: white;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 5px;
+}
+
+/* Contact Form on Right */
+#contact {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+}
+
+/* Section Headings */
+section h2 {
+    color: #203b60;
+    font-size: 18px;
+    margin-top: 0;
+    border-bottom: 2px solid #dce2eb;
+    padding-bottom: 5px;
+}
+
+section h3 {
+    color: #203b60;
+    font-size: 14px;
+}
+
+/* Profile Image */
+#about img {
+    border-radius: 50%;
+    display: block;
+    margin: 10px 0;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Education Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+th {
+    background-color: #203b60;
+    color: white;
+    padding: 8px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #dce2eb;
+}
+
+/* Interests and Goals */
+#interests {
+    line-height: 1.6;
+}
+
+#interests ul,
+#interests ol {
+    padding-left: 20px;
+}
+
+/* Contact Form */
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: cursive;
+}
+
+/* Radio Buttons and Checkboxes */
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 12px;
+    padding: 10px;
+}
+
+fieldset label {
+    display: inline;
+    margin-right: 8px;
+}
+
+legend {
+    color: #203b60;
+    font-weight: bold;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background-color: #203b60;
+    color: white;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: cursive;
+}
+
+input[type="submit"]:hover {
+    background-color: #36577f;
+}
+
+/* Footer */
+footer {
+    background-color: #dce5f5;
+    text-align: center;
+    padding: 12px;
+    margin-top: 15px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+footer a {
+    color: #203b60;
+}
+
+/* Horizontal Lines */
+hr {
+    display: none;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    #contact {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
